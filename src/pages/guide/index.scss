@@ -1,0 +1,22 @@
+.guide-list {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  width: 100%;
+  box-sizing: border-box;
+  .cu-item {
+    width: 50%;
+    box-sizing: border-box;
+    image,
+    img {
+      width: 100%;
+    }
+    display: flex;
+    flex-direction: column;
+  }
+}
+.index-GuideIndex{
+   .image{
+      max-height: calc(100vh - 260px);
+    }
+}

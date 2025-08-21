@@ -1,0 +1,59 @@
+.imgupload .img-list {
+  display: flex;
+  flex-wrap: wrap;
+  overflow: hidden;
+}
+.imgupload{
+  width: 100%;
+  .cu-bar{
+    .action{width: auto!important;font-size: medium!important;text-align: left;}
+  }
+}
+.imgupload .img-list .cu-item {
+  width:calc((100% - 40px) / 3);
+  position: relative;
+  overflow: hidden;
+  height: 48Px;
+  padding-bottom: calc((100% - 40px) / 3);
+  margin-bottom: 10px;
+  margin-right: 10px;
+  border-radius: 6px;
+}
+
+.imgupload .img-list .cu-item .cu-tag {
+  color: white;
+  background-color: rgba(0, 0, 0, 0.5);
+  position: absolute;
+  top: 0;
+  right: 0;
+  border-top-right-radius: 6px;
+}
+
+.imgupload .cu-item taro-image-core {
+  width: 100%;
+  height: 100%;
+  border-radius: 6px;
+  position: absolute;
+  display: inline-block;
+  box-sizing: border-box;
+}
+
+.imgupload .img-list .cu-item img {
+  width: 100%;
+  height: 100%;
+}
+
+.imgupload .img-list .cu-item.solids [class*="cuIcon-"] {
+  position: absolute;
+  font-size: 33px;
+  color: var(--grey);
+  margin: auto;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}

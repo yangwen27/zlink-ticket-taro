@@ -1,0 +1,94 @@
+.ticket-item-swiper{
+  width: 320px;
+  height: 240px;
+}
+.booking-date{
+  height: 100px;
+  margin: 10px;
+  padding-right: 50px;
+
+}
+.bookinginfo,.booking-date{
+  display: flex;
+  align-items: center;
+radio .wx-radio-input {
+
+    border-radius: 0;
+
+    width: 0;
+    height: 0;
+
+  }
+
+  radio .wx-radio-input.wx-radio-input-checked {
+display: none;
+    border-radius: 0;
+    
+      width: 0;
+      height: 0;
+
+  }
+
+  radio .wx-radio-input.wx-radio-input-checked::before {
+
+    border-radius: 0;
+
+    width: 0;
+
+    height: 0;
+
+    line-height: 0;
+
+    text-align: center;
+
+    font-size: 15px;
+
+    color: transparent;
+
+    background: transparent;
+
+    transform: translate(-50%, -50%) scale(1);
+
+    -webkit-transform: translate(-50%, -50%) scale(1);
+
+  }
+
+  radio:after {
+      content: '';
+      display: none;
+    }
+    radio:before{
+    content: '';
+    display: none;
+  }
+  .radio{
+    display: inline-block;
+    height: 80px;
+    line-height: 80px;
+    margin-left: 20px;border: none;
+    border-radius: 10px;
+    border:1px solid var(--cyan);
+    padding: 0 10px;
+  
+  }
+  .radio[checked]{
+    background-color: var(--cyan);
+    border-radius: 10px;
+    color: white;
+   
+  }
+  .radio[checked]::after{
+    content: '';
+    width: 0;
+    height: 0;
+    border: none !important;
+
+  }
+}
+.bookinginfo{
+  flex:1;
+}
+// .cu-form-group{
+//   // .title{width:100px ;}
+// }
+.booking-title{min-width: 180px;}

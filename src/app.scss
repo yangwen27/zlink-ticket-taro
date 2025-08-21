@@ -1,0 +1,355 @@
+@import '~taro-ui/dist/style/components/rate.scss';
+@import '~taro-ui/dist/style/components/icon.scss';
+@import './css/colorui.scss';
+
+.taro_page {
+  background-color: #f1f1f1 !important;
+}
+
+taro-button-core+taro-button-core {
+  margin-top: 0 !important;
+}
+.cu-card.article>.cu-item .content>taro-image-core,
+.cu-card.article>.cu-item .content>.img{
+        width: 160px;
+        height: 120px;
+        margin-right: 20px;
+        border-radius: 6px;
+}
+taro-view-core{
+  .card-swiper {
+    height: 237px;
+    taro-swiper-item-core {
+        width: calc(100% - 110px);
+        left: 70px;
+        height:237px;;
+        box-sizing: border-box;
+        padding: 40px 0px 00px;
+        overflow: initial;
+        taro-image-core{
+          position: relative;
+             width:calc(100% - 110px);
+            height: 100%;
+            border-radius: 6px;
+            image{
+              height: 100%;
+            }
+        }
+      }
+  }
+}
+.price::before {
+  content: '￥';
+}
+
+.price::after {
+  content: '元';
+}
+
+.hide {
+  width: 0px;
+  height: 0px;
+  display: none;
+}
+
+page {
+  height: 100%;
+  background-color: var(--ghostWhite);
+}
+
+.float-rb-btn {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 100;
+}
+
+.float-bottom-btn {
+  position: fixed;
+  right: 0px;
+  left: 0px;
+  bottom: 20px;
+  z-index: 100;
+}
+
+.cmd-btn>button,.cmd-btn>taro-button-core {
+  border-radius: 0;
+}
+taro-view-core{
+.grid.col-4.grid-square {
+  .solids{
+      width: 96px;
+        height: 96px;
+        align-items: center;
+        text-align: center;
+        display: flex;
+        justify-self: center;
+        justify-content: center;
+        margin:10px;
+      [class*=cuIcon-] {
+          font-family: "cuIcon";
+          font-size: 1rem;
+          font-style: normal;
+        }
+  }
+    .bg-img {
+      position: relative;
+      padding-bottom: calc((100% - 60px) / 4);
+      height: 0;
+      width: calc((100% - 60px) / 4);
+      taro-image-core{
+        width:96px;
+        height: 96px;
+      }
+    }
+  }
+}
+
+
+
+.float-bottom {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+
+.cu-load.mloading::before {
+  content: '\e67a';
+  animation: cuIcon-spin 2s infinite linear;
+}
+
+
+switch {
+  zoom: 1.6;
+}
+
+radio::before,
+checkbox::before {
+  top: 50%;
+  left: 0rpx;
+}
+
+.text-del {
+  text-decoration: line-through;
+}
+
+.gray {
+  -webkit-filter: grayscale(100%);
+  filter: progid:DXImageTransform.Microsoft.BasicImage(graysale=1);
+}
+
+image [src=''],
+.imgbg {
+  //background-image: url('./images/img.png');
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-color: gray;
+}
+
+.cu-load image {
+  background-image: none;
+  background-color: white;
+}
+
+canvas {
+  z-index: 1;
+}
+
+.cu-card.article>.cu-item .content>image,
+.cu-card.article>.cu-item .content>.img {
+  width: 240rpx;
+  height: 6.4em;
+  margin-right: 20rpx;
+  border-radius: 6rpx;
+}
+
+.drawerPage {
+  background-image: var(--gradualBlue);
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.DrawerPage {
+  position: fixed;
+  width: 100vw;
+  height: 100vh;
+  left: 0vw;
+  background-color: #f1f1f1;
+  transition: all 0.4s;
+}
+
+.DrawerPage.show {
+  transform: scale(0.9, 0.9);
+  left: 85vw;
+  box-shadow: 0 0 60rpx rgba(0, 0, 0, 0.2);
+  transform-origin: 0;
+}
+
+.DrawerWindow {
+  position: absolute;
+  width: 80vw;
+  height: 100vh;
+  left: 0;
+  top: 0;
+  transform: scale(0.9, 0.9) translateX(-100%);
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.4s;
+}
+
+.DrawerWindow.show {
+  transform: scale(1, 1) translateX(0%);
+  opacity: 1;
+  pointer-events: all;
+}
+
+.DrawerClose {
+  position: absolute;
+  width: 40vw;
+  height: 100vh;
+  right: 0;
+  top: 0;
+  color: transparent;
+  padding-bottom: 30rpx;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  background-image: linear-gradient(90deg, rgba(0, 0, 0, 0.01), rgba(0, 0, 0, 0.6));
+  letter-spacing: 5px;
+  font-size: 50rpx;
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.4s;
+}
+
+.DrawerClose.show {
+  opacity: 1;
+  pointer-events: all;
+  width: 15vw;
+  color: #fff;
+}
+
+.DrawerPage .cu-bar.tabbar .action button.icon {
+  width: 64rpx;
+  height: 64rpx;
+  line-height: 64rpx;
+  margin: 0;
+  display: inline-block;
+}
+
+.DrawerPage .cu-bar.tabbar .action .cu-avatar {
+  margin: 0;
+}
+
+.DrawerPage .nav {
+  flex: 1;
+}
+
+.DrawerPage .nav .cu-item.cur {
+  border-bottom: 0;
+  position: relative;
+}
+
+.DrawerPage .nav .cu-item.cur::after {
+  content: '';
+  width: 10rpx;
+  height: 10rpx;
+  background-color: currentColor;
+  position: absolute;
+  bottom: 10rpx;
+  border-radius: 10rpx;
+  left: 0;
+  right: 0;
+  margin: auto;
+}
+
+.DrawerPage .cu-bar.tabbar .action {
+  flex: initial;
+}
+
+.wx-userAvatar {
+  // position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 5rpx solid #f1f1f1;
+  overflow: hidden;
+}
+
+.bg-log1,
+.bg-logPay {
+  background-color: var(--cyan);
+  color: var(--white);
+}
+
+.bg-log2,
+.bg-logCancelPay {
+  background-color: var(--grey);
+  color: var(--white);
+}
+
+.bg-log10,
+.bg-logSystemFee {
+  background-color: var(--red);
+  color: var(--white);
+}
+
+.bg-log20,
+.bg-logCharge {
+  background-color: var(--orange);
+  color: var(--white);
+}
+
+.bg-log100,
+.bg-logRollBack {
+  background-color: var(--black);
+  color: var(--white);
+}
+
+.myindex-menu{
+  nav{
+    width: 700px;
+    overflow: hidden;
+  }
+}
+.cu-radioGroup{
+.cu-radio {
+    border: var(--cyan) 1px solid;
+    margin: 10px;
+    padding: 10px;
+    color: var(--cyan);
+    border-radius: 10px;
+  }
+    .cu-radio::after, .cu-radio[checked]::before, .cu-radio::before,
+     .cu-radio[checked]::after{
+      content: none;
+    }
+
+  .cu-radio[checked] {
+    background-color: var(--cyan);
+    color: var(--white)
+  }
+
+  .wx-radio-input {
+      width: 0px;
+      height: 0px;
+    }
+
+  .wx-radio-input.wx-radio-input-checked::before {
+      width: 0px;
+        height: 0px;
+    }
+}
+
+.two-lines {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  /*  显示两行 */
+  -webkit-box-orient: vertical;
+  text-overflow: ellipsis;
+}

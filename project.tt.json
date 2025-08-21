@@ -1,0 +1,13 @@
+{
+    "miniprogramRoot": "./dist/tt",
+    "projectname": "欢乐多儿童游乐",
+    "description": "票务小程序",
+    "appid": "",
+    "setting": {
+        "urlCheck": false,
+        "es6": false,
+        "postcss": false,
+        "minified": false
+    },
+    "compileType": "miniprogram"
+}

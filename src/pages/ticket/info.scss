@@ -1,0 +1,16 @@
+.ticket_tip::before{ content: '*';}
+.cu-bar.tabbar.shop .action{width: 110px;}
+.sharebtn{display: flex;justify-items: center;align-items: center;}
+.sharebtn text{flex:1;text-align: center;display: block;}
+
+.index-screen-swiper{
+  width:750;
+  height: 562;
+ taro-swiper-item-core{
+    height: 240px;
+  }
+    taro-image-core {
+        height:100%;
+        width: 100%;
+      }
+}

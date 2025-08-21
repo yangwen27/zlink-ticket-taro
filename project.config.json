@@ -1,0 +1,27 @@
+{
+    "appid": "",
+    "compileType": "miniprogram",
+    "libVersion": "2.17.0",
+    "miniprogramRoot": "dist/weapp/",
+    "srcMiniprogramRoot": "dist/weapp/",
+    "packOptions": {
+        "ignore": [],
+        "include": []
+    },
+    "setting": {
+        "urlCheck": false,
+        "coverView": true,
+        "showShadowRootInWxmlPanel": true,
+        "babelSetting": {
+            "ignore": [],
+            "disablePlugins": [],
+            "outputPath": ""
+        },
+        "packNpmRelationList": [],
+        "condition": false
+    },
+    "editorSetting": {
+        "tabIndent": "insertSpaces",
+        "tabSize": 4
+    }
+}

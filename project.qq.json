@@ -1,0 +1,7 @@
+{
+    "miniprogramRoot": "./dist/qq",
+    "projectname": "taro3",
+    "description": "票务小程序",
+    "appid": "",
+    "compileType": "miniprogram"
+}
